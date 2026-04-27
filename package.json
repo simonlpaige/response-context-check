@@ -1,0 +1,28 @@
+{
+  "name": "response-context-check",
+  "version": "1.0.0",
+  "description": "Stop AI assistants from treating stale user messages as answers to questions they just asked. Timestamp + intent heuristics, 200 lines, zero deps.",
+  "main": "index.js",
+  "bin": {
+    "response-context-check": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ai-assistant",
+    "context",
+    "conversation",
+    "middleware",
+    "openclaw"
+  ],
+  "author": "Simon Paige <simonlpaige@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/simonlpaige/response-context-check"
+  }
+}
